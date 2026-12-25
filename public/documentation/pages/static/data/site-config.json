@@ -1,0 +1,67 @@
+{
+    "BrandName": "RAVEN-C2",
+    "AuthorHandle": "@MatrixTM26",
+    "LogoPath": "images/raven.svg",
+    "RepositoryUrl": "https://github.com/MatrixTM26/RAVEN-C2",
+    "LicenseName": "AGPL-3.0",
+    "CopyrightText": "\u00a9 2023-2026 @MatrixTM26 \u00b7 AGPL-3.0",
+    "NavItems": [
+        {
+            "Id": "Hero",
+            "Label": "Overview",
+            "Icon": "fa-solid fa-house"
+        },
+        {
+            "Id": "Features",
+            "Label": "Features",
+            "Icon": "fa-solid fa-bolt"
+        },
+        {
+            "Id": "Installation",
+            "Label": "Install",
+            "Icon": "fa-solid fa-terminal"
+        },
+        {
+            "Id": "Interfaces",
+            "Label": "Modes",
+            "Icon": "fa-solid fa-display"
+        },
+        {
+            "Id": "Security",
+            "Label": "Security",
+            "Icon": "fa-solid fa-shield-halved"
+        },
+        {
+            "Id": "Database",
+            "Label": "Database",
+            "Icon": "fa-solid fa-database"
+        },
+        {
+            "Id": "Legal",
+            "Label": "Legal",
+            "Icon": "fa-solid fa-scale-balanced"
+        }
+    ],
+    "QuickLinks": [
+        {
+            "Label": "GitHub",
+            "Url": "https://github.com/MatrixTM26/RAVEN-C2",
+            "Icon": "fa-brands fa-github"
+        },
+        {
+            "Label": "Quick Start",
+            "Url": "https://github.com/MatrixTM26/RAVEN-C2/blob/main/QUICKSTART.md",
+            "Icon": "fa-solid fa-book-open"
+        },
+        {
+            "Label": "Security",
+            "Url": "https://github.com/MatrixTM26/RAVEN-C2/blob/main/SECURITY.md",
+            "Icon": "fa-solid fa-lock"
+        },
+        {
+            "Label": "License",
+            "Url": "https://github.com/MatrixTM26/RAVEN-C2/blob/main/LICENSE",
+            "Icon": "fa-solid fa-file-contract"
+        }
+    ]
+}

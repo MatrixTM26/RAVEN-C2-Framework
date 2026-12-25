@@ -1,0 +1,62 @@
+name: Deploy Documentation Pages
+
+on:
+    push:
+        branches:
+            - main
+        paths:
+            - "public/documentation/pages/**"
+            - "public/images/**"
+            - ".github/workflows/pages-deplpyment.yml"
+    workflow_dispatch:
+
+permissions:
+    contents: read
+    pages: write
+    id-token: write
+
+concurrency:
+    group: "pages"
+    cancel-in-progress: false
+
+jobs:
+    BuildAndDeploy:
+        environment:
+            name: github-pages
+            url: ${{ steps.deployment.outputs.page_url }}
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout Repository
+              uses: actions/checkout@v4
+
+            - name: Sync Root Public Images
+              run: |
+                  mkdir -p public/documentation/pages/public/images
+                  if [ -f public/images/raven.svg ]; then cp public/images/raven.svg public/documentation/pages/public/images/raven.svg; fi
+
+            - name: Setup Node Runtime
+              uses: actions/setup-node@v4
+              with:
+                  node-version: "20"
+
+            - name: Install Dependencies
+              working-directory: public/documentation/pages
+              run: npm install
+
+            - name: Build Svelte Site
+              working-directory: public/documentation/pages
+              run: npm run build
+              env:
+                  VITE_BASE_PATH: /${{ github.event.repository.name }}/
+
+            - name: Configure GitHub Pages
+              uses: actions/configure-pages@v5
+
+            - name: Upload Pages Artifact
+              uses: actions/upload-pages-artifact@v3
+              with:
+                  path: public/documentation/pages/dist
+
+            - name: Deploy To GitHub Pages
+              id: deployment
+              uses: actions/deploy-pages@v4

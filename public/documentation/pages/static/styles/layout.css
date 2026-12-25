@@ -1,0 +1,97 @@
+.AppShell {
+    position: relative;
+    min-height: 100vh;
+    background: var(--BgCanvas);
+    overflow-x: clip;
+}
+
+.MainContent {
+    position: relative;
+    z-index: 1;
+    width: min(1120px, 100% - 2rem);
+    margin: 0 auto;
+    padding: 6.2rem 0 3.5rem;
+}
+
+.DocSection {
+    scroll-margin-top: 5.8rem;
+    padding: 4.25rem 0;
+    border-bottom: 1px solid rgba(48, 54, 61, 0.72);
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+        opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.DocSection.SectionVisible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.DocSection:last-of-type {
+    border-bottom: none;
+}
+
+.SectionHeader {
+    max-width: 680px;
+    margin-bottom: 2.25rem;
+}
+
+.SectionTitle {
+    font-family: var(--FontBody);
+    font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+    font-weight: 700;
+    line-height: 1.16;
+    letter-spacing: -0.02em;
+    color: var(--TextPrimary);
+    margin-bottom: 0.65rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.SectionTitleLine {
+    position: relative;
+    padding-left: 0.9rem;
+}
+
+.SectionTitleLine::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.18em;
+    bottom: 0.18em;
+    width: 3px;
+    background: var(--BorderStrong);
+    transition: background 0.3s ease;
+}
+
+.DocSection.SectionActive .SectionTitleLine::before {
+    background: var(--RainbowGradient);
+    background-size: 300% 300%;
+    animation: RainbowFlow 6s ease infinite;
+}
+
+.SectionDescription {
+    color: var(--TextSecondary);
+    font-size: 1rem;
+    max-width: 62ch;
+}
+
+.CleanGridTwo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .MainContent {
+        width: min(100% - 1.25rem, 1120px);
+        padding-top: 5.2rem;
+    }
+
+    .DocSection {
+        padding: 3rem 0;
+    }
+}

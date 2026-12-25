@@ -1,0 +1,265 @@
+{
+    "Hero": {
+        "TitlePrimary": "RAVEN",
+        "TitleSecondary": "C2",
+        "Subtitle": "Multi-platform adversary emulation framework built in Java for authorized red team operations and security research.",
+        "PrimaryCtaLabel": "Installation",
+        "PrimaryCtaTarget": "Installation",
+        "SecondaryCtaLabel": "Source Code",
+        "Specs": [
+            {
+                "Label": "Runtime",
+                "Value": "Java 17+",
+                "Icon": "fa-brands fa-java"
+            },
+            {
+                "Label": "Crypto",
+                "Value": "AES-256-GCM",
+                "Icon": "fa-solid fa-key"
+            },
+            {
+                "Label": "Auth",
+                "Value": "mTLS PKCS12",
+                "Icon": "fa-solid fa-certificate"
+            },
+            {
+                "Label": "TeamServer",
+                "Value": "REST :5001",
+                "Icon": "fa-solid fa-server"
+            }
+        ]
+    },
+    "Features": {
+        "Title": "Core Capabilities",
+        "Description": "Decoupled architecture engineered for encrypted transport, concurrent sessions, and collaborative operations.",
+        "Items": [
+            {
+                "Title": "Multi-Interface Control",
+                "Description": "Web Panel (HTTP), CLI terminal, and JavaFX desktop GUI.",
+                "Icon": "fa-solid fa-layer-group"
+            },
+            {
+                "Title": "AES-256-GCM Encryption",
+                "Description": "End-to-end authenticated encryption across agent traffic.",
+                "Icon": "fa-solid fa-shield-halved"
+            },
+            {
+                "Title": "Mutual TLS (mTLS)",
+                "Description": "Agent verification using PKCS12 client certificates.",
+                "Icon": "fa-solid fa-certificate"
+            },
+            {
+                "Title": "Concurrent Sessions",
+                "Description": "Thread-safe session handling for parallel operations.",
+                "Icon": "fa-solid fa-network-wired"
+            },
+            {
+                "Title": "Event-Driven Engine",
+                "Description": "Decoupled event bus separating dispatch, logging, and UI.",
+                "Icon": "fa-solid fa-diagram-project"
+            },
+            {
+                "Title": "Cross-Platform JVM",
+                "Description": "Consistent execution on Windows, Linux, and macOS.",
+                "Icon": "fa-solid fa-laptop-code"
+            },
+            {
+                "Title": "Role-Based Access",
+                "Description": "Operator tiers: SUPER, ADMIN, OPERATOR, and MEMBER.",
+                "Icon": "fa-solid fa-users-gear"
+            },
+            {
+                "Title": "TeamServer API",
+                "Description": "Collaborative REST endpoint exposed on default port 5001.",
+                "Icon": "fa-solid fa-server"
+            }
+        ]
+    },
+    "Installation": {
+        "Title": "Installation & CLI",
+        "Description": "Requires Java 17+, Maven 3.8+, and Git. Switch target OS below to copy the exact commands.",
+        "Platforms": [
+            {
+                "Id": "linux",
+                "Label": "Linux",
+                "Icon": "fa-brands fa-linux",
+                "Steps": [
+                    {
+                        "Index": "01",
+                        "Title": "Clone Repository",
+                        "Language": "bash",
+                        "Command": "git clone --branch main https://github.com/MatrixTM26/RAVEN-C2.git && cd RAVEN-C2"
+                    },
+                    {
+                        "Index": "02",
+                        "Title": "Build Artifact",
+                        "Language": "bash",
+                        "Command": "mvn clean package -q"
+                    },
+                    {
+                        "Index": "03",
+                        "Title": "Run Framework",
+                        "Language": "bash",
+                        "Command": "java -jar target/raven-3.0.0.jar"
+                    }
+                ]
+            },
+            {
+                "Id": "windows",
+                "Label": "Windows",
+                "Icon": "fa-brands fa-windows",
+                "Steps": [
+                    {
+                        "Index": "01",
+                        "Title": "Clone Repository",
+                        "Language": "powershell",
+                        "Command": "git clone --branch main https://github.com/MatrixTM26/RAVEN-C2.git; Set-Location RAVEN-C2"
+                    },
+                    {
+                        "Index": "02",
+                        "Title": "Build Artifact",
+                        "Language": "powershell",
+                        "Command": "mvn clean package -q"
+                    },
+                    {
+                        "Index": "03",
+                        "Title": "Run Framework",
+                        "Language": "powershell",
+                        "Command": "java -jar target\\raven-3.0.0.jar"
+                    }
+                ]
+            },
+            {
+                "Id": "macos",
+                "Label": "macOS",
+                "Icon": "fa-brands fa-apple",
+                "Steps": [
+                    {
+                        "Index": "01",
+                        "Title": "Clone Repository",
+                        "Language": "zsh",
+                        "Command": "git clone --branch main https://github.com/MatrixTM26/RAVEN-C2.git && cd RAVEN-C2"
+                    },
+                    {
+                        "Index": "02",
+                        "Title": "Build Artifact",
+                        "Language": "zsh",
+                        "Command": "mvn clean package -q"
+                    },
+                    {
+                        "Index": "03",
+                        "Title": "Run Framework",
+                        "Language": "zsh",
+                        "Command": "java -jar target/raven-3.0.0.jar"
+                    }
+                ]
+            }
+        ]
+    },
+    "Interfaces": {
+        "Title": "Operation Modes",
+        "Description": "Select the interface suited to your workflow, from headless CLI sessions to multi-operator REST control.",
+        "Items": [
+            {
+                "Name": "Web Panel (HTTP)",
+                "Icon": "fa-solid fa-globe",
+                "Meta": "webstart / webstop",
+                "Summary": "Browser control surface toggled dynamically at runtime."
+            },
+            {
+                "Name": "CLI Console",
+                "Icon": "fa-solid fa-terminal",
+                "Meta": "Interactive",
+                "Summary": "Full command set for sessions, operators, and profiles."
+            },
+            {
+                "Name": "JavaFX GUI",
+                "Icon": "fa-solid fa-window-maximize",
+                "Meta": "Desktop",
+                "Summary": "Sidebar panels: Overview, Sessions, Command Center, Terminal, Logs, Settings."
+            },
+            {
+                "Name": "TeamServer",
+                "Icon": "fa-solid fa-circle-nodes",
+                "Meta": "Port 5001",
+                "Summary": "Dedicated REST API for multi-operator collaboration."
+            }
+        ]
+    },
+    "Security": {
+        "Title": "Security & Operator Roles",
+        "Description": "Encrypted agent transport paired with certificate authentication and strict RBAC privilege tiers.",
+        "Transport": [
+            {
+                "Title": "AES-256-GCM",
+                "Detail": "Authenticated end-to-end encryption for all agent payloads.",
+                "Icon": "fa-solid fa-lock"
+            },
+            {
+                "Title": "mTLS PKCS12",
+                "Detail": "Mutual certificate verification before session registration.",
+                "Icon": "fa-solid fa-file-shield"
+            },
+            {
+                "Title": "Session Isolation",
+                "Detail": "Thread-safe concurrent state management per session.",
+                "Icon": "fa-solid fa-code-branch"
+            }
+        ],
+        "Roles": [
+            {
+                "Role": "SUPER",
+                "Scope": "Full system authority, global configuration, and operator governance."
+            },
+            {
+                "Role": "ADMIN",
+                "Scope": "Manage operators, profiles, server settings, and active operations."
+            },
+            {
+                "Role": "OPERATOR",
+                "Scope": "Interact with authorized sessions and run assigned simulation tasks."
+            },
+            {
+                "Role": "MEMBER",
+                "Scope": "Scoped collaborative visibility for monitoring and support."
+            }
+        ]
+    },
+    "Database": {
+        "Title": "Database Backends",
+        "Description": "Set the storage engine inside raven.properties using the db.type key.",
+        "ConfigSnippet": "db.type=sqlite",
+        "Backends": [
+            {
+                "Backend": "In-memory",
+                "Value": "none",
+                "Notes": "Default mode without disk persistence.",
+                "Icon": "fa-solid fa-memory"
+            },
+            {
+                "Backend": "SQLite",
+                "Value": "sqlite",
+                "Notes": "File-based database, no external server required.",
+                "Icon": "fa-solid fa-file-lines"
+            },
+            {
+                "Backend": "PostgreSQL",
+                "Value": "postgres",
+                "Notes": "Production-grade relational storage.",
+                "Icon": "fa-solid fa-database"
+            },
+            {
+                "Backend": "MongoDB",
+                "Value": "mongo",
+                "Notes": "Document-oriented backend.",
+                "Icon": "fa-solid fa-leaf"
+            }
+        ]
+    },
+    "Legal": {
+        "Title": "Authorized Use & Disclaimer",
+        "WarningTitle": "Explicit Written Authorization Required",
+        "Paragraphs": ["RAVEN C2 Framework is designed strictly for legitimate security research, educational testing, and authorized red team simulation operations.", "Unauthorized access or intrusion constitutes a criminal offense under applicable cybercrime laws. If authorization is unclear, stop and obtain written permission first."],
+        "Checklist": ["Acting as a qualified security professional within legal boundaries.", "Holding written authorization covering every target system in scope.", "Accepting full legal and moral responsibility for all actions.", "Complying with AGPL-3.0 and SECURITY.md disclosure guidelines."]
+    }
+}

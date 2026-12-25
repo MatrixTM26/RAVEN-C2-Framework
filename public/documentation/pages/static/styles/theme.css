@@ -1,0 +1,155 @@
+@keyframes RainbowFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes OrigamiIn {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+:root {
+    --BgCanvas: #0d1117;
+    --BgInset: #090c10;
+    --BgSurface: #161b22;
+    --BgSurfaceAlt: #1c2128;
+    --BorderDefault: #30363d;
+    --BorderStrong: #484f58;
+    --TextPrimary: #e6edf3;
+    --TextSecondary: #9198a1;
+    --TextMuted: #7d8590;
+    --AccentBlue: #58a6ff;
+    --AccentRed: #f85149;
+    --RainbowGradient: linear-gradient(120deg, #ff5f6d, #ffc371, #3fb950, #58a6ff, #a371f7, #ff6bcb, #ff5f6d);
+    --FontDisplay: "Tourney", sans-serif;
+    --FontBody: "Space Grotesk", sans-serif;
+    --OrigamiCut: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+    --OrigamiCutSm: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+    --ShadowOrigami: 0 14px 34px rgba(0, 0, 0, 0.44);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    background-color: var(--BgCanvas);
+    color: var(--TextPrimary);
+    font-family: var(--FontBody);
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--BgCanvas);
+    color: var(--TextPrimary);
+    font-family: var(--FontBody);
+    line-height: 1.62;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: var(--FontBody);
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: inherit;
+}
+
+.RainbowText {
+    background-image: var(--RainbowGradient);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: RainbowFlow 7s ease infinite;
+}
+
+.OrigamiCard {
+    position: relative;
+    background: linear-gradient(155deg, var(--BgSurfaceAlt) 0%, var(--BgSurface) 100%);
+    clip-path: var(--OrigamiCut);
+    padding: 1px;
+    transition:
+        transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.28s ease;
+}
+
+.OrigamiCard::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--BorderDefault);
+    z-index: 0;
+    transition: opacity 0.32s ease;
+}
+
+.OrigamiCard::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--RainbowGradient);
+    background-size: 300% 300%;
+    opacity: 0;
+    z-index: 0;
+    transition: opacity 0.32s ease;
+    animation: RainbowFlow 6s linear infinite;
+}
+
+.OrigamiCard:hover {
+    transform: translateY(-3px);
+}
+
+.OrigamiCard:hover::after {
+    opacity: 1;
+}
+
+.OrigamiCardInner {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(160deg, #1b2027 0%, #141920 100%);
+    clip-path: var(--OrigamiCut);
+}
+
+.OrigamiCardInner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(225deg, rgba(230, 237, 243, 0.08) 0%, rgba(230, 237, 243, 0.01) 52%, transparent 52%);
+    pointer-events: none;
+}
+
+.FaIconClean {
+    display: inline-block;
+    background: none;
+    border: none;
+    padding: 0;
+}
