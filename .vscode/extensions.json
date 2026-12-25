@@ -1,0 +1,8 @@
+{
+    "recommendations": [
+        "esbenp.prettier-vscode",
+        "xaver.clang-format",
+        "ms-python.black-formatter",
+        "EditorConfig.EditorConfig"
+    ]
+}

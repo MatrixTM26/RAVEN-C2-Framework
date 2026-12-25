@@ -1,0 +1,213 @@
+# Default Behavior
+# Auto-detect text files and normalize line endings to LF in the repository.
+* text=auto
+
+# JVM & Build Ecosystem
+*.java text eol=lf diff=java
+*.kt text eol=lf
+*.kts text eol=lf
+*.groovy text eol=lf
+*.scala text eol=lf
+*.fxml text eol=lf
+*.gradle text eol=lf
+*.properties text eol=lf
+*.mf text eol=lf
+gradlew text eol=lf
+mvnw text eol=lf
+*.jar binary
+*.war binary
+*.ear binary
+*.class binary
+*.jmod binary
+
+# Systems Languages (C / C++ / C# / Rust / Go / Assembly)
+*.c text eol=lf diff=cpp
+*.h text eol=lf diff=cpp
+*.cc text eol=lf diff=cpp
+*.cpp text eol=lf diff=cpp
+*.cxx text eol=lf diff=cpp
+*.hh text eol=lf diff=cpp
+*.hpp text eol=lf diff=cpp
+*.hxx text eol=lf diff=cpp
+*.cs text eol=lf diff=csharp
+*.csx text eol=lf diff=csharp
+*.csproj text eol=lf
+*.sln text eol=crlf
+*.rs text eol=lf diff=rust
+*.go text eol=lf diff=golang
+*.asm text eol=lf
+*.s text eol=lf
+*.S text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+Makefile text eol=lf
+*.mk text eol=lf
+*.meson text eol=lf
+
+# Scripting & Automation
+# Unix / POSIX Shell (must stay LF)
+*.sh text eol=lf diff=bash
+*.bash text eol=lf diff=bash
+*.zsh text eol=lf
+*.fish text eol=lf
+*.ksh text eol=lf
+
+# Windows Scripts (must stay CRLF)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+*.psd1 text eol=crlf
+*.vbs text eol=crlf
+*.reg text eol=crlf
+
+# Python, Perl, Ruby, Lua
+*.py text eol=lf diff=python
+*.pyi text eol=lf diff=python
+*.pyw text eol=lf diff=python
+*.pl text eol=lf diff=perl
+*.pm text eol=lf diff=perl
+*.rb text eol=lf diff=ruby
+*.lua text eol=lf
+
+# Web & Frontend
+*.html text eol=lf diff=html
+*.htm text eol=lf diff=html
+*.xhtml text eol=lf diff=html
+*.css text eol=lf diff=css
+*.scss text eol=lf diff=css
+*.sass text eol=lf diff=css
+*.less text eol=lf diff=css
+*.js text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.ts text eol=lf
+*.mts text eol=lf
+*.cts text eol=lf
+*.jsx text eol=lf
+*.tsx text eol=lf
+*.wasm binary
+
+# Configuration, Serialization & Infrastructure
+*.xml text eol=lf
+*.xsd text eol=lf
+*.xsl text eol=lf
+*.xslt text eol=lf
+*.svg text eol=lf
+*.json text eol=lf
+*.jsonc text eol=lf
+*.json5 text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.ini text eol=lf
+*.cfg text eol=lf
+*.conf text eol=lf
+*.env text eol=lf -diff
+*.env.* text eol=lf -diff
+*.sql text eol=lf
+*.proto text eol=lf
+*.graphql text eol=lf
+*.gql text eol=lf
+*.tf text eol=lf
+*.tfvars text eol=lf
+*.hcl text eol=lf
+Dockerfile text eol=lf
+*.dockerfile text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.editorconfig text eol=lf
+
+# Documentation & Plain Text
+*.txt text eol=lf
+*.md text eol=lf diff=markdown
+*.markdown text eol=lf diff=markdown
+*.rst text eol=lf
+*.adoc text eol=lf
+*.csv text eol=lf
+*.tsv text eol=lf
+LICENSE text eol=lf
+NOTICE text eol=lf
+README text eol=lf
+
+# Certificates, Keys & Security Artifacts
+*.pem text eol=lf -diff
+*.crt binary
+*.cer binary
+*.cert binary
+*.csr text eol=lf -diff
+*.key text eol=lf -diff
+*.pub text eol=lf
+*.der binary
+*.pfx binary
+*.p12 binary
+*.jks binary
+*.keystore binary
+*.truststore binary
+
+# Binaries, Executables, Libraries & Firmware
+*.bin binary
+*.exe binary
+*.dll binary
+*.so binary
+*.so.* binary
+*.dylib binary
+*.a binary
+*.lib binary
+*.o binary
+*.obj binary
+*.elf binary
+*.sys binary
+*.pdb binary
+*.msi binary
+*.deb binary
+*.rpm binary
+*.apk binary
+*.img binary
+*.iso binary
+
+# Archives & Databases
+*.zip binary
+*.tar binary
+*.gz binary
+*.tgz binary
+*.bz2 binary
+*.xz binary
+*.7z binary
+*.rar binary
+*.zst binary
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
+
+# Media, Fonts & Documents
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.icns binary
+*.bmp binary
+*.tiff binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.mp4 binary
+*.mov binary
+*.avi binary
+*.webm binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.eot binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+
+# Export Exclusions
+.gitattributes export-ignore
+.gitignore export-ignore
+.github export-ignore

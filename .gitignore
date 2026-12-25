@@ -1,0 +1,11 @@
+*.pem
+*.crt
+*.log
+*.db
+*.sql
+*.sqlite
+*.bin
+*.pyc
+
+node_modules/
+__pycache__/
