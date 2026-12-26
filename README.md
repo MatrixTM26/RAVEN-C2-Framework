@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="public/images/logo.svg" width="200px" />
+    <img src="public/images/raven.svg" width="200px" />
 </div>
 
 # RAVEN C2 Framework
@@ -169,7 +169,7 @@ RAVEN supports multiple storage backends, configured in `raven.properties` via `
 
 <p align="center">
     &copy;
-    Copyright 2023-2026 
+    Copyright 2023-2026
     <a href="https://github.com/MatrixTM26">@MatrixTM26</a>
     &nbsp;
     &middot;
