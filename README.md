@@ -163,7 +163,9 @@ RAVEN supports multiple storage backends, configured in `raven.properties` via `
 - **Documentation:** [Open](https://matrixtm26.github.io/RAVEN-C2/)
 - **Wiki:** [Open](https://github.com/MatrixTM26/RAVEN-C2/wiki)
 - **Security Policy:** [SECURITY.md](./SECURITY.md)
-- **Contributing:** [CONTRIBUTING.md](./.github/CONTRIBUTING.md)
+- **Contributing:** [CONTRIBUTING.md](./CONTRIBUTING.md)
+- **Code of Conduct:** [CODE-OF-CONDUCT.md](./CODE-OF-CONDUCT.md)
+- **Support:** [SUPPORT.md](./SUPPORT.md)
 
 ---
 

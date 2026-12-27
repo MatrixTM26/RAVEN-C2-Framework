@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest a project improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Requests must be consistent with authorized security testing and the project's lawful-use expectations.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What user need or project limitation would this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the change and its expected benefits.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Mention any alternatives or tradeoffs you considered.
+    validations:
+      required: false

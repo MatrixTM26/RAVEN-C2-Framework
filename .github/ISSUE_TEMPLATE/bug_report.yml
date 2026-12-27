@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a reproducible problem in an authorized environment
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials, private keys, personal information, live third-party targets, or sensitive data. Report security vulnerabilities privately using SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Identify the release, branch, or commit where the issue occurs.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system and relevant runtime versions; omit private host details.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Describe what happened and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Provide minimal steps using only a lab or systems you are authorized to test.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs
+      description: Add relevant logs after removing secrets and identifying details.
+      render: text
+    validations:
+      required: false
