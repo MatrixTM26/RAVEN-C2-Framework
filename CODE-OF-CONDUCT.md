@@ -1,13 +1,23 @@
 # Code of Conduct
 
-We want this project to be a welcoming, respectful place for collaboration. Everyone participating in project spaces is expected to:
+## Our Commitment
 
-- Be considerate and respectful, including when disagreeing.
-- Give and accept constructive feedback in good faith.
-- Keep discussion focused on the project and its authorized, lawful use.
-- Respect other people's privacy and do not post personal or confidential information.
-- Avoid harassment, discrimination, threats, insults, and disruptive behavior.
+We are committed to providing a respectful, inclusive, and constructive environment for everyone participating in this project.
 
-Maintainers may edit or remove contributions that violate these expectations and may restrict participation when necessary. To report a conduct concern, contact the repository maintainer privately through GitHub. Do not use public issues for sensitive reports.
+## Expected Behavior
 
-This code applies to repository issues, pull requests, discussions, and other project spaces managed by the maintainers.
+- Treat others with respect and communicate constructively.
+- Accept good-faith feedback and focus discussion on the project.
+- Respect privacy and do not publish personal or sensitive information.
+
+## Unacceptable Behavior
+
+Harassment, discrimination, threats, personal attacks, doxxing, and disruptive or abusive conduct are not acceptable.
+
+## Enforcement
+
+Project maintainers may edit or remove content that violates this code and may limit participation when necessary. Decisions will be made with the safety of participants and the health of the project in mind.
+
+## Reporting
+
+Report a conduct concern privately to the maintainers at [COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com). Include enough context to assess the concern; reports will be handled as confidentially as practical.
