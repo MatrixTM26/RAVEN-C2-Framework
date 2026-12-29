@@ -185,4 +185,4 @@ RAVEN supports multiple storage backends, configured in `raven.properties` via `
 
 ## Contact
 
-[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
